@@ -1229,12 +1229,13 @@ const startIO = new IntersectionObserver(es => es.forEach(e => { startVisible = 
 startIO.observe($('#start'));
 /* Set FORM_ENDPOINT to a form backend (e.g. a Formspree URL or your own contact.php) to receive submissions directly.
    Left empty, the form opens the visitor's email app with the message ready to send to alok@yamly.com. */
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formspree.io/f/xpprwqgn';
 const form = $('#pform'), fmsg = $('#fmsg'), fsub = $('#fsub');
 form.addEventListener('submit', async e => {
   e.preventDefault(); const f = new FormData(form); const name = (f.get('name') || '').trim(), email = (f.get('email') || '').trim();
   if (!name || !/^\S+@\S+\.\S+$/.test(email)) { fmsg.style.color = 'var(--coral)'; fmsg.textContent = 'Please add your name and a work email.'; return; }
   f.append('request', INT[intent].s);
+  f.append('_subject', 'Yamly: ' + INT[intent].s + ' for ' + (f.get('company') || name));
   if (FORM_ENDPOINT) {
     fsub.disabled = true; fmsg.style.color = 'var(--p2)'; fmsg.textContent = 'Sending…';
     try {
