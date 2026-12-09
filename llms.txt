@@ -1,0 +1,21 @@
+# Yamly
+
+> Yamly is the Engineering World Model: it maps how a software organization really works, from decisions to code to infrastructure, and checks every change against that map, whether the change comes from a person or a coding agent. Access is read-only, every finding links to its source, and checks re-run on every pull request.
+
+Yamly is built for engineering leaders (CTOs, VPs of Engineering, heads of platform and SRE) whose teams ship with coding agents and keep hitting repeat incidents, undocumented tribal knowledge, and code that drifts from what was decided.
+
+## What Yamly does
+
+- [The problem](https://yamly.com/#problem): Incidents come from facts that are only meaningful in context (a retry limit, an ADR, a data contract). Better search or more context does not fix this; a smaller set of checked, connected facts does.
+- [Approach](https://yamly.com/#approach): Yamly reads code, infrastructure, specs, tickets, incidents and chat; breaks them into facts such as decisions, rules, tables and KPIs; links what depends on, supersedes or conflicts with what; and tests each fact against the code and live config that actually run.
+- [How it works](https://yamly.com/#how): Read-only connectors for GitHub, GitLab, AWS, Terraform, Kubernetes, Confluence, Google Docs, PDFs, Jira, Linear, Slack, monitoring, incidents and postmortems. Start with one repo and one wiki.
+- [Where it works](https://yamly.com/#surfaces): Yamly Guard holds risky pull requests before merge, coding agents call Yamly to check a change, owners decide in Slack, findings show in CI, and on-call gets likely causes linked to past incidents. Yamly Calibrate checks whether what runs matches what was decided.
+- [Proof](https://yamly.com/#proof): Yamly is evaluated on Kestrel, a test company on real cloud and SaaS with planted failures. Early results are published on the page, with the caveat that evaluation is still early.
+
+## Get started
+
+- [Free scan, live demo or design partnership](https://yamly.com/#start): The free scan checks whether your code and infrastructure run the way your decisions and docs say they should. Contact: alok@yamly.com
+
+## Company
+
+- Founded by Alok Kumar, previously co-founder and CTO of Karza Technologies. Based in Mumbai, India.
